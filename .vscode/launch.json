@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [{
+    "name": "Codebase Explorer · Demo",
+    "type": "node",
+    "request": "launch",
+    "program": "${workspaceFolder}/examples/demo.ts",
+    "console": "integratedTerminal",
+    "skipFiles": ["<node_internals>/**"]
+  }]
+}
